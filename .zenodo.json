@@ -27,14 +27,7 @@
   ],
   "language": "eng",
   "access_right": "open",
-  "related_identifiers": [
-    {
-      "relation": "isDocumentedBy",
-      "identifier": "10.5281/zenodo.10823456",
-      "scheme": "doi",
-      "resource_type": "publication-article"
-    }
-  ],
+  "related_identifiers": [],
   "communities": [],
   "notes": "Release R5.0.0 (IRON OMEGA R5). Validation suite: 445 tests passing (100%). Statement coverage: 70% on tenir_governance. Policy fingerprint (default): d083e0b82a16c04d."
 }
