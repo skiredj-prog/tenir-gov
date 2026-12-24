@@ -12,7 +12,7 @@ version: "5.0.0"
 date-released: "2026-06-29"
 license: Apache-2.0
 repository-code: "https://github.com/skiredj-prog/tenir-gov"
-doi: 10.5281/zenodo.10823456
+doi: 10.5281/zenodo.21264802
 url: "https://github.com/skiredj-prog/tenir-gov"
 keywords:
   - governance
@@ -32,14 +32,5 @@ authors:
     orcid: https://orcid.org/0009-0003-2678-4069
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.10823456
-    description: "Zenodo archive of TENIR-Gov R5.0.0 (IRON OMEGA R5)"
-references:
-  - type: article
-    title: "TENIR-Gov: Governance Middleware for AI-Enabled Operational Systems"
-    authors:
-      - family-names: Skiredj
-        given-names: Abdelaziz
-    journal: SoftwareX
-    year: 2026
-    doi: 10.5281/zenodo.10823456
+    value: 10.5281/zenodo.21264802
+    description: "Zenodo concept DOI for the TENIR-Gov version series; not a version-specific DOI"

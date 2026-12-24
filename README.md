@@ -3,7 +3,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
 [![CI](https://github.com/skiredj-prog/tenir-gov/actions/workflows/tenir-ci.yml/badge.svg)](https://github.com/skiredj-prog/tenir-gov/actions/workflows/tenir-ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.10823456.svg)](https://doi.org/10.5281/zenodo.10823456)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21264802.svg)](https://doi.org/10.5281/zenodo.21264802)
 
 **TENIR-Gov** is an open-source governance middleware that sits between decision-producing AI agents and downstream execution services. It enforces explicit policies, validates operational intents through a neuro-symbolic grammar layer, and persists every governance decision in a cryptographically verifiable Merkle-based audit ledger — independently of any underlying AI model.
 
@@ -282,14 +282,18 @@ Measured on AMD Ryzen 9 7950X · 64 GB DDR5 · Ubuntu 22.04 · 10,000 sequential
 
 ## Citation
 
-If you use TENIR-Gov in your research, please cite:
+If you use TENIR-Gov in your research, please cite the software:
 
 ```
-Skiredj, A. (2026). TENIR-Gov: Governance Middleware for AI-Enabled Operational Systems.
-SoftwareX. https://doi.org/10.5281/zenodo.10823456
+Skiredj, A. (2026). TENIR-Gov: Governance Middleware for AI-Enabled Operational Systems
+(version 5.0.0) [Software]. TENIR Labs. https://github.com/skiredj-prog/tenir-gov
 ```
 
 Or use the `CITATION.cff` file in this repository.
+
+The DOI [10.5281/zenodo.21264802](https://doi.org/10.5281/zenodo.21264802) identifies the TENIR-Gov version series on Zenodo, not version 5.0.0.
+
+**Correction (December 2026).** Until then this repository gave the DOI 10.5281/zenodo.10823456 as its own. That DOI belongs to an unrelated article by other authors: do not use it to cite TENIR-Gov.
 
 ---
 
